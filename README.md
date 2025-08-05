@@ -108,14 +108,3 @@
   <b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.
   </p>
 </details>
-
-	
-
-
-</br></br>
-	
-## Contributions Graph
-	
-<p align = "center">
-	<img src = "https://github-readme-activity-graph.vercel.app/graph?username=FastPumpkin&bg_color=2e292c&color=9e4c98&line=9e4c98&point=a14c9b&area=true&hide_border=true" alt = "Snake Game"/>
-</p>
